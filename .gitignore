@@ -1,0 +1,43 @@
+# Credentials and sensitive data
+*.json
+!workflow/*.json
+*.key
+*.pem
+.env
+.env.local
+
+# API keys
+api-keys.txt
+credentials.txt
+
+# Personal data
+personal-data/
+real-financials/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.backup
+*.bak
+*-backup.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Logs
+*.log
+logs/
+
+# Screenshots with sensitive data (mark with _sensitive suffix)
+*_sensitive.*
