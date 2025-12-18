@@ -224,7 +224,7 @@ MIT License - See [LICENSE](./LICENSE) for details
 
 ## 🙋‍♂️ About
 
-Built by an aspiring AI-focused CFO exploring the intersection of finance and automation.
+Built by an AI-focused finance professional exploring the intersection of finance and automation.
 
 **Tech Stack:** n8n, OpenAI GPT-4, Google Sheets API, Slack API
 
